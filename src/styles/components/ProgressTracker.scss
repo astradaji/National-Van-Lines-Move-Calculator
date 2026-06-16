@@ -1,0 +1,113 @@
+.progress-tracker {
+  background-color: $blue2;
+  &__items {
+    display: flex;
+    color: #fff;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+    height: 50px;
+    max-width: 370px;
+    margin: auto;
+    @include breakpoint(sm) {
+      max-width: none;
+      height: 80px;
+    }
+  }
+  &__step {
+    display: none;
+    font-weight: 500;
+    @include breakpoint(sm) {
+      display: block;
+    }
+  }
+  &__bar {
+    width: 100%;
+    max-width: 340px;
+    margin: auto;
+    height: 2px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    position: absolute;
+    top: 30px;
+    @include breakpoint(sm) {
+      max-width: 550px;
+      top: 56px;
+    }
+    &--overlay {
+      background: rgb(239, 64, 68);
+      background: linear-gradient(
+        90deg,
+        rgba(239, 64, 68, 1) 86%,
+        rgba(255, 255, 255, 0) 100%
+      );
+    }
+  }
+  &__bar-wrap {
+    width: 280px;
+    height: 43px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    @include breakpoint(sm) {
+      width: 550px;
+    }
+  }
+  &__block {
+    width: percentage(1/5);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  &__point {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    background: $blue1;
+    margin-top: $gutter;
+    z-index: 100;
+    transition: ease 0.6s all;
+    &.active {
+      border: 3px solid#EF4044;
+      background-color: $blue1;
+      transition: ease 0.6s all;
+    }
+  }
+  &__pointer {
+    width: 325px;
+    height: 43px;
+    margin: auto;
+    position: absolute;
+    left: 50%;
+    top: 12px;
+    transform: translateX(-50%);
+    z-index: 9999;
+    @include breakpoint(sm) {
+      width: 590px;
+      top: 38px;
+      left: 50%;
+    }
+    img {
+      width: 45px;
+    }
+  }
+  &__icon {
+    position: absolute;
+    width: 100%;
+  }
+  &__mobile {
+    padding: $base $base * 2;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    @include breakpoint(sm) {
+      display: none;
+    }
+    span {
+      margin-right: $gutter;
+    }
+  }
+}

@@ -1,0 +1,75 @@
+.form-group {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: $base * 3;
+  &__header {
+    width: 100%;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: $base * 2;
+  }
+}
+
+.radio-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 500;
+  font-size: 16px;
+  flex: 1;
+  transition: ease 0.2s all;
+  cursor: pointer;
+
+  &:active {
+    transform: scale(0.9);
+  }
+
+  .radio-block__image {
+    position: relative;
+  }
+
+  .radio-block__outline {
+    border: 2px solid transparent;
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    width: calc(100% + 4px);
+    bottom: -2px;
+    border-radius: 6px;
+  }
+
+  &.active {
+    color: $red3;
+    transition: ease 0.2s all;
+  }
+
+  input {
+    display: none;
+  }
+
+  &__image {
+    transition: ease 0.2s all;
+    border: 2px solid white;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 4px 4px 15px -2px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    margin-bottom: $base * 2;
+    padding: $base;
+    background: #fff;
+    &:hover {
+      box-shadow: 4px 4px 28px -2px rgba(0, 0, 0, 0.22);
+    }
+    &:active {
+      box-shadow: 3px 3px 20px -2px rgba(0, 0, 0, 0.22);
+    }
+  }
+  img {
+    height: 100%;
+    transition: ease 0.2s all;
+  }
+}

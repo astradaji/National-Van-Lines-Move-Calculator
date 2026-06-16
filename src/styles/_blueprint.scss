@@ -1,0 +1,15 @@
+/**
+ * VARIABLES
+ * (Keep these so your custom SCSS can still use Blueprint's variables and colors)
+ */
+
+@import "~@blueprintjs/core/src/common/variables";
+@import "~@blueprintjs/core/src/common/colors";
+
+/**
+ * BASE & COMPONENTS
+ * (Replaced raw SCSS imports with pre-compiled CSS to bypass Dart Sass errors)
+ */
+
+@import "~@blueprintjs/core/lib/css/blueprint.css";
+@import "~@blueprintjs/icons/lib/css/blueprint-icons.css";

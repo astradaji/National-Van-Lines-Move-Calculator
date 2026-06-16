@@ -1,0 +1,176 @@
+.form-fields {
+  // margin-top: $base * 6;
+  &__block {
+    margin-bottom: $base * 4;
+  }
+  label {
+    font-size: 14px;
+    font-weight: 700;
+    @include breakpoint(sm) {
+      font-size: 14px;
+    }
+    // letter-spacing: 0.4px;
+  }
+  .input {
+    height: 40px;
+    border: 1px solid #ccc;
+    box-shadow: none;
+    border-radius: 4px;
+    margin-top: $base;
+    padding: 0 $gutter;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+    transition: 0.4s ease all;
+    background-color: #fff;
+
+    @include breakpoint(sm) {
+      margin-top: $base;
+    }
+    &:focus {
+      border: 1px solid $blue1;
+      transition: 0.4s ease all;
+    }
+  }
+  textarea.input {
+    padding: 0.75rem;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .DayPickerInput {
+    width: 100%;
+    input {
+      background-image: url('/styles/images/calendar.svg');
+      background-repeat: no-repeat;
+      background-position: 8px center;
+      padding-left: 35px;
+      background-size: 20px;
+    }
+  }
+  .zip-code {
+    margin-bottom: $base * 3;
+  }
+  .checkbox-wrap {
+    display: flex;
+    align-items: center;
+    font-weight: 700 !important;
+    margin-top: $base * 2;
+  }
+  .checkbox {
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    min-height: 20px;
+    border: 1px solid #ababab;
+    margin: 0 $gutter 0 0;
+  }
+  .bp3-checkbox {
+    margin-top: $base * 3;
+    white-space: nowrap;
+  }
+}
+
+.radio {
+  margin-bottom: $base * 2;
+  display: flex;
+  font-weight: 700 !important;
+}
+
+.radio-row {
+  margin: $gutter 0;
+  width: 100%;
+  display: grid;
+  grid-gap: $base * 2;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  justify-items: center;
+  @include breakpoint(sm) {
+    grid-template-columns: repeat(4, minmax(0,1fr));
+  }
+
+  > div {
+      width: 100%;
+  }
+}
+
+.radio-toolbar input[type="radio"] {
+  display: none;
+}
+
+.radio-toolbar label {
+  display: inline-block;
+  padding: $base 0;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 0;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+input[disabled]{
+  opacity: 0.6;
+}
+
+textarea {
+  min-height: 170px;
+}
+
+.radio-toolbar input[type="radio"]:checked {
+  border: 1px solid red;
+}
+
+.error,
+.warning {
+  background-color: #ffe0d6;
+  color: #f12316;
+  display: block;
+  margin-top: $base/2;
+  border-radius: 3px;
+  padding: $base/2 $base;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.warning {
+  background-color: #fff3d6;
+  color: $orange1;
+}
+
+.container {
+  .css-2b097c-container {
+    margin-top: $gutter;
+  }
+  .css-yk16xz-control {
+    min-height: 40px;
+    border: 1px solid #ababab;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+    transition: 0.4s ease all;
+    border-radius: 4px;
+    &:focus {
+      border: 1px solid $blue1;
+      transition: 0.4s ease all;
+    }
+  }
+  .css-1pahdxg-control {
+    box-shadow: none;
+    border: 1px solid #ababab;
+    min-height: 40px;
+    font-size: 16px;
+    &:hover {
+      border: 1px solid #ababab;
+      outline: 0;
+      box-shadow: none;
+    }
+  }
+}

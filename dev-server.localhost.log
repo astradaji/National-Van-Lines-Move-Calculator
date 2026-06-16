@@ -1,0 +1,21 @@
+Attempting to bind to HOST environment variable: localhost
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: https://cra.link/advanced-config
+
+(node:3204) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[34mi[39m [90m｢wds｣[39m: Project is running at http://localhost:3000/
+[34mi[39m [90m｢wds｣[39m: webpack output is served from 
+[34mi[39m [90m｢wds｣[39m: Content not from webpack is served from C:\Users\abhis\Downloads\wordpress+plugin\national-van-lines-move-calulator\public
+[34mi[39m [90m｢wds｣[39m: 404s will fallback to /
+Starting the development server...
+
+Compiled successfully!
+
+You can now view nvl-calculator in the browser.
+
+  http://localhost:3000
+
+Note that the development build is not optimized.
+To create a production build, use yarn build.
+

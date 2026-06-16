@@ -1,0 +1,49 @@
+.quote-summary {
+  background-color: #ebeff4;
+  border-radius: 6px;
+  padding: $base * 3 $base * 2;
+  margin-bottom: 1em;
+  @include breakpoint(md) {
+    padding: $base * 3 $base * 4;
+  }
+  &__row {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid rgba(0, 57, 118, 0.15);
+    padding: $base * 2 0 0 0;
+    margin-top: $base * 2;
+  }
+  &__contact {
+    color: $red3;
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    margin-top: $base * 3;
+    span {
+      margin-right: $gutter;
+    }
+    a {
+      color: $red3;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+    }
+  }
+  h6 {
+    margin: $base * 2 0 0 0;
+  }
+  p {
+    margin-top: $base * 2;
+    line-height: 24px;
+  }
+  h3 {
+    margin: 0;
+  }
+  h4 {
+    margin: 0 $base * 2 0 0;
+  }
+  .checkbox-wrap {
+    font-size: 0.875rem;
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,147 @@
+#moving-calculator {
+  font-family: $pt-font-family;
+  margin: 0;
+  background-color: #fafafa;
+  //Typography
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 .h1,
+  .h2,
+  .h3,
+  .h4,
+  .h5,
+  .h6 {
+    font-weight: 300;
+    font-family: $pt-font-family;
+  }
+
+  h1,
+  .h1 {
+    font-size: 2.5rem;
+  }
+
+  h2,
+  .h2 {
+    font-size: 1.5rem;
+  }
+
+  h3,
+  .h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000;
+    @include breakpoint(md) {
+      font-size: 1.625rem;
+    }
+
+    strong {
+      color: $red3;
+      font-weight: 800;
+    }
+  }
+
+  h4,
+  .h4 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    // margin-bottom: $base * 3;
+  }
+
+  h5,
+  .h5 {
+    font-size: 1rem;
+  }
+
+  h6,
+  .h6 {
+    font-size: 0.875rem;
+  }
+
+  a {
+    position: relative;
+    display: inline-block;
+    color: $pt-intent-primary;
+  }
+
+  p {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: $pt-intent-primary;
+    // letter-spacing: 0.6px;
+    line-height: 24px;
+  }
+
+  hr {
+    border: 0;
+    height: 1px;
+    background: #ededed;
+    margin: 1.3rem auto;
+    max-width: 350px;
+
+    @include breakpoint(md) {
+      max-width: 100%;
+    }
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.popular-posts > div {
+  display: flex;
+  align-items: stretch;
+  margin-bottom: 20px;
+}
+
+.page-title {
+  padding: 15px;
+}
+
+.info-block {
+  h4 {
+    margin: 0;
+  }
+}
+
+@keyframes headShake {
+  0% {
+    transform: translateX(0);
+  }
+
+  6.5% {
+    transform: translateX(-6px) rotateY(-9deg);
+  }
+
+  18.5% {
+    transform: translateX(5px) rotateY(7deg);
+  }
+
+  31.5% {
+    transform: translateX(-3px) rotateY(-5deg);
+  }
+
+  43.5% {
+    transform: translateX(2px) rotateY(3deg);
+  }
+
+  50% {
+    transform: translateX(0);
+  }
+}
+
+.error-shake {
+  animation-timing-function: ease-in-out;
+  animation-name: headShake;
+  border-color: $red3 !important;
+  color: $red3 !important;
+}
+
+input {
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+}

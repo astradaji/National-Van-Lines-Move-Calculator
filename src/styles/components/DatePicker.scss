@@ -1,0 +1,44 @@
+
+.dateRange.rdrCalendarWrapper .rdrDayHovered .rdrDayNumber:after {
+  border: 0 none;
+}
+
+.rdrCalendarWrapper {
+  margin-top: 0.5rem;
+  color: #182026;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0 0.75rem;
+  width: 100%;
+}
+
+.rdrCalendarWrapper {
+    font-size: 16px;
+}
+
+.rdrMonth {
+  width: 100%;
+}
+
+.rdrDayStartOfMonth .rdrDayInPreview,
+.rdrDayStartOfMonth .rdrDayEndPreview,
+.rdrDayStartOfWeek .rdrDayInPreview,
+.rdrDayStartOfWeek .rdrDayEndPreview {
+  border-top-left-radius: 1.2em;
+  border-bottom-left-radius: 1.2em;
+}
+
+.rdrDayEndOfMonth .rdrDayInPreview,
+.rdrDayEndOfMonth .rdrDayStartPreview,
+.rdrDayEndOfWeek .rdrDayInPreview,
+.rdrDayEndOfWeek .rdrDayStartPreview {
+  border-top-right-radius: 1.2em;
+  border-bottom-right-radius: 1.2em;
+}
+
+@media screen and (max-width: 600px) {
+  .rdrCalendarWrapper {
+    font-size: 14px;
+  }
+}
+

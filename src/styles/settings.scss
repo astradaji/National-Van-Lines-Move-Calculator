@@ -1,0 +1,113 @@
+#moving-calculator {
+  $base: 8px;
+  $gutter: 12px;
+
+  ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 690px;
+    margin: auto;
+    padding: 0 $base * 2;
+    @include breakpoint(sm) {
+      padding: 0;
+    }
+  }
+
+  .confirmation {
+    .quote-summary {
+      margin: $base * 5 0;
+    }
+    padding-bottom: $base * 4 !important;
+    h3 {
+      padding: 0;
+    }
+  }
+
+  .section {
+    padding: $base * 5 0 $base 0;
+  }
+
+  .mb-32 {
+    margin-bottom: 32px;
+  }
+
+  .flex-end {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .space-between {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .row {
+    padding: 0 !important;
+  }
+
+  .spacing {
+    margin: $base * 2 0 $base * 3 0;
+  }
+
+  .bold {
+    font-weight: 700;
+  }
+
+  .note {
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: $gutter/2;
+    letter-spacing: 0;
+    span {
+      color: $blue1;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  }
+
+  .book-label {
+    margin-top: $base * 4;
+  }
+
+  .book-subtitle {
+    font-size: 12px;
+    font-weight: lighter;
+    padding-top: 10px;
+    margin-top: -10px;
+  }
+
+  .payment {
+    margin-top: $base * 2;
+  }
+
+  .payment-block {
+    padding-bottom: $base * 3;
+    h4 {
+      margin-top: $gutter;
+    }
+  }
+
+  .bp3-callout {
+    h4 {
+      margin-top: 0;
+    }
+    li {
+      color: $red2;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}

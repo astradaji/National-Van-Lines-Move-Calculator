@@ -1,0 +1,49 @@
+.button-group {
+  border-top: 1px solid #ddd;
+  padding-top: $base * 3;
+  margin-top: $gutter;
+  padding-bottom: $base * 7;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.button {
+  min-width: 120px;
+  height: 45px;
+  font-family: $pt-font-family;
+  box-shadow: none;
+  font-weight: 500;
+  transition: ease 0.2s all;
+  outline: none;
+  line-height: 1;
+  &--flex-right {
+    justify-content: flex-end;
+  }
+  &.bp3-button {
+    background-color: $red3;
+    background-image: none;
+    box-shadow: none;
+    padding: 0 $base * 3;
+    color: #fff;
+    &:hover {
+      transition: ease 0.2s all;
+      background-color: #fd6468;
+    }
+
+    &[disabled]:hover {
+      background-color: $light-gray1;
+    }
+  }
+  &.bp3-minimal {
+    border: 1px solid $red3;
+    background-color: transparent;
+    color: $red3;
+    &:hover {
+      transition: ease 0.2s all;
+      background-color: #ffe0d6;
+      color: $red3;
+    }
+  }
+}

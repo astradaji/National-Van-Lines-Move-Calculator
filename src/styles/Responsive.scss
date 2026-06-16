@@ -1,0 +1,71 @@
+$breakpoints: (
+  sm: 40em,
+  md: 64em,
+  lg: 80em,
+  xl: 120em,
+);
+
+@mixin breakpoint($breakpoint) {
+  @media only screen and (min-width: map-get($map: $breakpoints, $key: $breakpoint)) {
+    @content;
+  }
+}
+
+:root {
+  --display: block;
+}
+
+.display--sm,
+.display--md,
+.display--lg,
+.display--xl {
+  display: none !important;
+}
+
+@include breakpoint(sm) {
+  .display--sm {
+    display: var(--display) !important;
+  }
+
+  .hide--sm {
+    display: none !important;
+  }
+}
+
+@include breakpoint(md) {
+  .display--md {
+    display: var(--display) !important;
+  }
+
+  .hide--md {
+    display: none !important;
+  }
+}
+
+@include breakpoint(lg) {
+  .display--lg {
+    display: var(--display) !important;
+  }
+
+  .hide--lg {
+    display: none !important;
+  }
+}
+
+@include breakpoint(xl) {
+  .display--xl {
+    display: var(--display) !important;
+  }
+
+  .hide--xl {
+    display: none !important;
+  }
+}
+
+.is-visible {
+  display: var(--display) !important;
+}
+
+.is-hidden {
+  display: none !important;
+}

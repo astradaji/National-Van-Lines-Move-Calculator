@@ -1,0 +1,41 @@
+.calendar {
+  position: absolute;
+  top: 105px;
+  padding-left: $base * 3;
+  z-index: 9999;
+  background-color: #fff;
+  span {
+    margin-right: $base * 3;
+    font-weight: 500;
+    font-size: 16px;
+    transition: ease 0.2s all;
+    &.active {
+      font-weight: 600;
+    }
+    &:hover {
+      cursor: pointer;
+      text-decoration: underline;
+      transition: ease 0.2s all;
+    }
+  }
+}
+
+.DateInput_input {
+  height: 40px;
+  padding: 0 $gutter;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  outline: none;
+  margin-top: $base * 2;
+  font-size: 16px;
+  min-width: 216px;
+  &:focus {
+    border: 1px solid $blue1;
+    transition: 0.4s ease all;
+  }
+}
+
+.SingleDatePickerInput__withBorder,
+.DateRangePickerInput__withBorder {
+  border: 0;
+}
